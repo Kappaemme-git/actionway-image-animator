@@ -1,0 +1,4 @@
+interface:
+  display_name: "Actionway Image Animator"
+  short_description: "Turn still images into short animated videos"
+  default_prompt: "Use $animate-images-with-actionway to animate this still image into a short video."

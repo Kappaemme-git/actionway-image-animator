@@ -1,0 +1,44 @@
+{
+  "name": "codex-actionway-image-animator",
+  "version": "0.1.0",
+  "description": "A Codex skill that turns a still image into a short animated video through Actionway with price confirmation before spending.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Francesco Mistero",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kappaemme-git/actionway-image-animator.git"
+  },
+  "homepage": "https://github.com/Kappaemme-git/actionway-image-animator#readme",
+  "bugs": {
+    "url": "https://github.com/Kappaemme-git/actionway-image-animator/issues"
+  },
+  "bin": {
+    "codex-actionway-image-animator": "bin/install.js"
+  },
+  "files": [
+    "animate-images-with-actionway",
+    "bin",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "pack:check": "npm pack --dry-run"
+  },
+  "keywords": [
+    "codex",
+    "skill",
+    "actionway",
+    "image-to-video",
+    "animation",
+    "ai-video"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
